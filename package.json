@@ -1,0 +1,24 @@
+{
+  "name": "node.js",
+  "version": "1.0.0",
+  "description": "learning node",
+  "main": "index.js",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "nodemon": "^3.1.14"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IshanSinha-26/node.js.git"
+  },
+  "author": "ishan sinha",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IshanSinha-26/node.js/issues"
+  },
+  "homepage": "https://github.com/IshanSinha-26/node.js#readme"
+}
