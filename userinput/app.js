@@ -1,0 +1,41 @@
+const http = require('http');
+
+const server = http.createServer((req, res) =>{
+    console.log(req.url, req.method, req.headers);
+
+    if(req.url ==='/'){
+        res.setHeader('Content-Type','text/html');
+        res.write('<html>');
+        res.write('<head><title> my first page </title></head>');
+        res.write('<body><h1> enter your details </h1>');
+        res.write('<form action="/submit-details" method="POST">');
+        res.write('<input type = "text" name= "username" placeholder="enter your name"><br>');
+        res.write('<label for= "male">Male</label>')
+        res.write('<input type = "radio" id="male" name="gender" value="male" />');
+        res.write('<label for= "female">Female</label>')
+        res.write('<input type = "radio" id="female" name="gender" value="female" />');
+        res.write('<br><input type= "submit" value="Submit">');
+        res.write('</form>')
+        res.write('</body>');
+        res.write('</html>');
+        return res.end();
+    } else if (req.url === '/product'){
+        res.setHeader('Content-Type','text/html');
+        res.write('<html>');
+        res.write('<head><title> my first page </title></head>');
+        res.write('<body><h1>checkout our products</h1></body>');
+        res.write('</html>');
+        return res.end();        
+    }
+    res.setHeader('Content-Type','text/html');
+    res.write('<html>');
+    res.write('<head><title> my first page </title></head>');
+    res.write('<body><h1> i dont know what the hell i am doing</h1></body>');
+    res.write('</html>');                                                                                                                              
+    res.end();
+});
+
+const port = 3000;
+server.listen(port, () =>{
+    console.log(`Server running on address http://localhost:${port}`);
+});
